@@ -1,0 +1,5 @@
+pandas
+pubchempy
+streamlit
+nltk
+scikit-learn

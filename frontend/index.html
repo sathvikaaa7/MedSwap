@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedSwap-AI | Intelligent Drug Alternatives</title>
+    <meta name="description" content="Find safe, effective medication alternatives based on clinical efficacy and patient sentiment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-gradients">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <div class="logo-container">
+                <span class="icon"></span>
+                <h1>MedSwap</h1>
+            </div>
+            <p class="subtitle">Discover safe medication alternatives.</p>
+        </header>
+
+        <section class="glass-card input-section">
+            <form id="recommendation-form">
+                <div class="form-group">
+                    <label for="condition">Target Condition</label>
+                    <input type="text" id="condition" name="condition" placeholder="e.g. acne, depression" required>
+                </div>
+                <div class="form-group">
+                    <label for="allergy">Known Allergy</label>
+                    <input type="text" id="allergy" name="allergy" placeholder="e.g. tetracycline, penicillin" required>
+                </div>
+                <button type="submit" class="primary-btn">
+                    <span>Find Alternatives</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+            </form>
+        </section>
+
+        <section class="results-container hidden" id="results-container">
+            <!-- Allergy Drug 3D Preview -->
+            <div class="allergy-preview hidden" id="allergy-preview">
+                <h2>Cross-Reactivity Profile: <span id="allergy-name-display"></span></h2>
+                <p>Drugs chemically similar to this structure are filtered out.</p>
+                <div id="allergy-viewer" class="mol-viewer"></div>
+            </div>
+
+            <div class="results-header">
+                <h2>Recommended Alternatives</h2>
+                <p id="results-meta"></p>
+            </div>
+            <div class="cards-grid" id="cards-grid">
+                <!-- Cards will be injected here -->
+            </div>
+        </section>
+
+        <div class="loader-container hidden" id="loader">
+            <div class="spinner"></div>
+            <p>Analyzing cross-reactivity and sentiment...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>⚠️ <strong>Disclaimer:</strong> For educational purposes only. Not medical advice.</p>
+    </footer>
+
+    <script src="https://3Dmol.org/build/3Dmol-min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

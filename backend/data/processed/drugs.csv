@@ -1,0 +1,153 @@
+urlDrugName,condition,rating,sentiment
+abilify,depression,6.0,0.5256
+accupril,hypertension,9.0,0.4404
+accutane,acne,7.806451612903226,0.37973870967741935
+actos,diabetes,7.0,0.9
+aczone,acne,8.0,-0.4684
+adderall,depression,5.0,-0.1808
+aldactone,acne,6.0,0.3437333333333334
+alprazolam,anxiety,9.4,0.08031999999999999
+ampicillin,acne,7.0,-0.3189
+atacand,high blood pressure,9.0,-0.29006666666666664
+atarax,anxiety,1.0,0.6369
+atenolol,high blood pressure,10.0,-0.5267
+atenolol,hypertension,9.0,-0.07655
+ativan,anxiety,7.166666666666667,0.0005499999999999949
+avapro,hypertension,10.0,-0.1531
+avita,acne,7.5,0.6412375
+azelex,acne,5.5,0.020000000000000018
+benicar,high blood pressure,9.0,-0.2023
+benicar,hypertension,10.0,-0.5563
+benicar-hct,high blood pressure,8.0,-0.8522
+benicar-hct,hypertension,5.5,-0.8976
+benzaclin,acne,8.0,0.1341
+buspar,anxiety,8.666666666666666,0.07263333333333337
+byetta,diabetes,10.0,0.18009999999999998
+byetta,type 2 diabetes,8.0,0.8221
+capoten,high blood pressure,1.0,-0.5574
+catapres,high blood pressure,9.0,-0.03965000000000002
+celexa,depression,6.166666666666667,-0.16232499999999997
+cipro,infection,1.0,-0.6717
+citalopram,anxiety,10.0,0.9387
+citalopram,depression,6.857142857142857,-0.04095
+cleocin,acne,7.0,0.60975
+clindamycin-topical,acne,9.0,0.128
+clonazepam,anxiety,9.0,-0.54635
+corgard,high blood pressure,10.0,-0.4404
+cozaar,high blood pressure,10.0,0.09954999999999997
+cymbalta,anxiety,8.5,-0.46799999999999997
+cymbalta,depression,7.0,0.33483846153846153
+desyrel,anxiety,2.0,-0.0624
+desyrel,depression,7.0,-0.8026
+diazepam,anxiety,1.0,-0.9467
+diazepam,depression,3.0,-0.8258
+differin,acne,6.892857142857143,0.28275
+diovan,high blood pressure,7.166666666666667,-0.004683333333333327
+diovan,hypertension,5.0,-0.5267
+doryx,acne,6.375,0.14700000000000002
+doxycycline,acne,6.833333333333333,0.3256833333333333
+duac,acne,7.0,0.25838333333333335
+dyrenium,high blood pressure,9.0,-0.3818
+dyrenium,hypertension,10.0,-0.296
+effexor,anxiety,4.0,-0.022
+effexor,depression,6.37037037037037,-0.1522962962962963
+effexor-xr,anxiety,7.333333333333333,-0.021316666666666668
+effexor-xr,depression,5.714285714285714,-0.33434761904761906
+elavil,depression,10.0,-0.9111
+emsam,depression,5.0,-0.4901
+enalapril,high blood pressure,6.0,-0.8271
+erythra-derm,acne,10.0,-0.8126
+erythromycin,acne,3.0,0.1531
+eulexin,acne,10.0,-0.5978
+evoclin,acne,5.0,0.34
+finacea,acne,8.5,0.2555
+fosinopril,high blood pressure,4.0,-0.8355
+glucophage,diabetes,7.333333333333333,-0.2512666666666667
+hydrochlorothiazide,high blood pressure,6.0,0.7349
+hydrochlorothiazide,hypertension,9.0,-0.6908
+hyzaar,high blood pressure,7.8,-0.5821799999999999
+hyzaar,hypertension,8.0,-0.6597
+inderal,hypertension,1.0,-0.3182
+kenalog,acne,2.0,0.7017
+klaron,acne,9.0,0.4508
+klonopin,anxiety,6.428571428571429,-0.13158571428571428
+lamictal,depression,6.0,-0.6096333333333334
+lexapro,anxiety,6.666666666666667,-0.142
+lexapro,depression,6.375,0.04961562500000001
+lipitor,high blood pressure,7.0,-0.8814
+lopressor,high blood pressure,4.5,0.15495
+lorazepam,anxiety,5.4,0.08428
+lotrel,high blood pressure,7.0,0.6872
+metformin,diabetes,7.0,0.27102857142857145
+metformin,type 2 diabetes,9.0,-0.18435
+metformin-extended-release,diabetes,10.0,-0.5688
+metoprolol,high blood pressure,7.5,0.12979999999999997
+metoprolol,hypertension,8.0,0.4215
+micardis,high blood pressure,3.6666666666666665,-0.3535
+micardis,hypertension,9.0,-0.4215
+minocin,acne,6.0,0.023650000000000004
+minocycline,acne,5.071428571428571,-0.019292857142857136
+mirtazapine,depression,1.0,0.8984
+neurontin,depression,8.0,-0.2942
+norvasc,high blood pressure,5.25,-0.2899
+norvasc,hypertension,7.4,-0.008380000000000009
+oracea,acne,6.0,0.33725
+ortho-tri-cyclen,acne,3.0,-0.0956
+ortho-tri-cyclen-lo,acne,7.0,0.0
+oxazepam,anxiety,7.0,-0.079
+pamelor,depression,7.0,-0.5775
+panixine-disperdose,acne,8.0,0.4065
+paxil,anxiety,8.571428571428571,-0.16354285714285716
+paxil,depression,5.695652173913044,-0.03536521739130434
+paxil-cr,anxiety,9.0,-0.9732
+paxil-cr,depression,4.0,-0.9712
+prinivil,diabetes,4.0,0.0
+prinivil,high blood pressure,5.0,-0.5925153846153847
+prinivil,hypertension,5.2,-0.63994
+pristiq,depression,8.666666666666666,-0.18333333333333335
+proloprim,acne,9.0,-0.0202
+propranolol,anxiety,9.0,-0.0082
+prozac,anxiety,9.0,-0.6468499999999999
+prozac,depression,7.5,-0.21231111111111112
+remeron,depression,3.6666666666666665,-0.06263333333333332
+renova,acne,8.0,0.13988333333333333
+retin-a,acne,7.0625,0.178
+retin-a-micro,acne,7.461538461538462,0.16103846153846155
+risperdal,anxiety,4.5,-0.60105
+ritalin,depression,5.0,0.9908
+sarafem,anxiety,3.0,-0.9745
+sarafem,depression,7.75,0.07441249999999998
+seroquel,anxiety,2.5,-0.44084999999999996
+serzone,depression,3.0,-0.5994
+solodyn,acne,2.75,-0.06065
+sotret,acne,8.142857142857142,0.18548571428571428
+spironolactone,acne,8.5,0.13184
+spironolactone,hypertension,6.0,-0.8331
+sular,high blood pressure,10.0,-0.8715
+symbyax,depression,2.0,-0.0897
+tarka,hypertension,9.0,0.7258
+tazorac,acne,7.0,0.35785
+tekturna,hypertension,10.0,0.3482
+tekturna-hct,high blood pressure,1.0,0.5267
+tenormin,high blood pressure,10.0,-0.8646499999999999
+tenormin,hypertension,8.0,-0.4019
+tetracycline,acne,5.4,0.14398
+toprol-xl,high blood pressure,9.0,0.4003
+triaz,acne,8.25,0.2325
+valium,anxiety,8.333333333333334,0.5203
+vasotec,high blood pressure,7.0,-0.802
+vasotec,hypertension,10.0,-0.9611
+vistaril,anxiety,1.0,-0.4019
+wellbutrin,anxiety,4.0,0.4884
+wellbutrin,depression,7.466666666666667,0.04020333333333334
+wellbutrin-sr,depression,7.875,-0.0850125
+wellbutrin-xl,depression,8.238095238095237,-0.2568047619047619
+xanax,anxiety,7.923076923076923,-0.07503076923076923
+yasmin,acne,8.0,0.4767
+zebeta,hypertension,9.0,-0.912
+zestoretic,high blood pressure,10.0,0.5267
+ziac,high blood pressure,8.0,-0.128
+ziana,acne,8.5,0.8316
+zoloft,anxiety,9.4,-0.21280000000000002
+zoloft,depression,7.28,-0.23964
+zyprexa,depression,10.0,-0.964
